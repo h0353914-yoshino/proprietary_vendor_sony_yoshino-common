@@ -6,9 +6,23 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/sony/yoshino-common
 
 PRODUCT_COPY_FILES += \
+    vendor/sony/yoshino-common/proprietary/system/etc/default-permissions/com.sonyericsson.android.camera.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/default-permissions/com.sonyericsson.android.camera.xml \
+    vendor/sony/yoshino-common/proprietary/system/etc/default-permissions/com.sonyericsson.android.camera3d.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/default-permissions/com.sonyericsson.android.camera3d.xml \
+    vendor/sony/yoshino-common/proprietary/system/etc/permissions/com.sony.device.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.sony.device.xml \
+    vendor/sony/yoshino-common/proprietary/system/etc/permissions/com.sonyericsson.idd.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.sonyericsson.idd.xml \
+    vendor/sony/yoshino-common/proprietary/system/etc/permissions/com.sonymobile.camera.addon.api.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.sonymobile.camera.addon.api.xml \
+    vendor/sony/yoshino-common/proprietary/system/etc/permissions/com.sonymobile.getmore.api.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.sonymobile.getmore.api.xml \
+    vendor/sony/yoshino-common/proprietary/system/etc/permissions/com.sonymobile.imageprocessor.bypasscamera.api.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.sonymobile.imageprocessor.bypasscamera.api.xml \
+    vendor/sony/yoshino-common/proprietary/system/etc/permissions/com.sonymobile.securedatamanager.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.sonymobile.securedatamanager.xml \
+    vendor/sony/yoshino-common/proprietary/system/etc/permissions/com.sonymobile.vibrationeffect.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.sonymobile.vibrationeffect.xml \
+    vendor/sony/yoshino-common/proprietary/system/etc/permissions/platform-com.sonyericsson.android.camera.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/platform-com.sonyericsson.android.camera.xml \
+    vendor/sony/yoshino-common/proprietary/system/etc/permissions/privapp-permissions-com.sonyericsson.android.addoncamera.artfilter.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-com.sonyericsson.android.addoncamera.artfilter.xml \
+    vendor/sony/yoshino-common/proprietary/system/etc/permissions/privapp-permissions-com.sonyericsson.android.camera.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-com.sonyericsson.android.camera.xml \
+    vendor/sony/yoshino-common/proprietary/system/etc/permissions/privapp-permissions-com.sonymobile.moviecreator.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-com.sonymobile.moviecreator.xml \
     vendor/sony/yoshino-common/proprietary/system/etc/permissions/privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-qti.xml \
     vendor/sony/yoshino-common/proprietary/system/etc/permissions/privapp-permissions-sony.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-sony.xml \
     vendor/sony/yoshino-common/proprietary/system/etc/sysconfig/qti_whitelist.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/qti_whitelist.xml \
+    vendor/sony/yoshino-common/proprietary/system/etc/sysconfig/somc_internal_whitelist.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/somc_internal_whitelist.xml \
     vendor/sony/yoshino-common/proprietary/system_ext/etc/dpm/dpm.conf:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/dpm/dpm.conf \
     vendor/sony/yoshino-common/proprietary/system_ext/etc/init/dpmd.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/dpmd.rc \
     vendor/sony/yoshino-common/proprietary/system_ext/etc/permissions/com.qti.dpmframework.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.qti.dpmframework.xml \
@@ -412,10 +426,10 @@ PRODUCT_PACKAGES += \
     libcacao_process_ctrl \
     libcameralight \
     libcammw \
-    libcammw_util \
     libcdsprpc \
     libchromaflash \
     libdepthmapwrapper \
+    libdualcameraddm \
     libexcal_core \
     libexcal_pal \
     libexcal_system \
@@ -534,48 +548,49 @@ PRODUCT_PACKAGES += \
     libqomx_jpegenc \
     libqomx_jpegenc_pipe \
     librebuffering \
+    libscveBlobDescriptor \
+    libscveBlobDescriptor_stub \
+    libscveCommon \
+    libscveCommon_stub \
+    libscveFaceLandmarks \
+    libscveFaceRecognition \
+    libscveObjectSegmentation \
+    libscveObjectTracker \
+    libscveObjectTracker_stub \
+    libscvePanorama \
+    libscvePanorama_lite \
     libseemore \
     libsmwrapper \
     libsomc_alfort \
     libsomc_alfortlp \
     libsomc_alfortlpserv \
-    libsomc_alfortrsc \
     libsomc_bordeaux \
-    libsomc_bordeauxrsc \
     libsomc_buttercake \
     libsomc_buttercakersc \
     libsomc_canele \
-    libsomc_canelersc \
     libsomc_cheesescone \
     libsomc_cheesesconersc \
     libsomc_chokoballcmn \
-    libsomc_chokoballpal \
     libsomc_dars \
     libsomc_darsrsc \
     libsomc_marble \
-    libsomc_marblersc \
     libsomc_melonpan \
-    libsomc_melonpanrsc \
     libsomc_mugichoco \
-    libsomc_mugichocorsc \
     libsomc_pretzchoco \
     libsomc_pretzchocorsc \
     libsomc_raisin \
-    libsomc_raisinrsc \
     libsomc_shortcake \
     libsomc_shortcakersc \
     libsomc_spica \
-    libsomc_spicarsc \
     libsomc_sumomo \
     libsomc_sumomolp \
     libsomc_sumomolpserv \
     libsomc_sumomorsc \
     libsomc_toppo \
-    libsomc_topporsc \
     libsomc_yummy \
-    libsomc_yummyrsc \
     libsony_fooddetect \
     libsony_naruto \
+    libubifocus \
     libvideobokeh \
     libvpphvx \
     libvpplibrary \
@@ -587,13 +602,7 @@ PRODUCT_PACKAGES += \
     vendor.somc.camera.device@3.2-impl \
     vendor.somc.camera.device@3.3-impl \
     vendor.somc.camera.device@3.4-impl \
-    vendor.somc.hardware.camera.cacao@1.0 \
-    vendor.somc.hardware.camera.cacao@2.0 \
     vendor.somc.hardware.camera.cacao@3.0-impl \
-    vendor.somc.hardware.camera.cacao@3.0 \
-    vendor.somc.hardware.camera.cacao@3.1 \
-    vendor.somc.hardware.camera.device@1.0 \
-    vendor.somc.hardware.camera.provider@1.0 \
     com.fingerprints.extension@1.0 \
     com.qualcomm.qti.ant@1.0 \
     com.qualcomm.qti.dpm.api@1.0_vendor \
@@ -824,12 +833,24 @@ PRODUCT_PACKAGES += \
     vendor.qti.diaghal@1.0 \
     vendor.qti.hardware.fm@1.0 \
     vendor.qti.imsrtpservice@3.0 \
+    CameraAddonPermission-release \
+    CameraCommonPermission-release \
+    CameraExtensionPermission-release \
+    ImageProcessorPermission-release \
+    SomcMovieCreator-release \
     CneApp \
     IWlanService \
     TimeService \
     QtiTelephonyService \
     dpmserviceapp \
     qcrilmsgtunnel \
+    com.sony.device \
+    com.sonyericsson.idd_impl \
+    com.sonymobile.camera.addon.api \
+    com.sonymobile.getmore.api \
+    com.sonymobile.imageprocessor.bypasscamera.api \
+    com.sonymobile.securedatamanager_impl \
+    com.sonymobile.vibrationeffect_impl \
     com.qti.dpmframework \
     dpmapi \
     qcrilhook \
