@@ -410,7 +410,6 @@ PRODUCT_PACKAGES += \
     libexcal_splitter_plugin \
     libexcal_stream_ctrl_plugin \
     camera.qcom \
-    sound_trigger.primary.msm8998 \
     libOmxVideoDSMode \
     libOmxVpp \
     libacdb-fts \
